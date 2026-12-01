@@ -7,7 +7,7 @@ IMAGE = "ghcr.io/hatim381/kraken-bootstrap:c27396655ac6cfc95944950f7e9a2d11b89be
 
 with DAG(
     dag_id="kraken_bootstrap",
-    schedule="0 6 * * *",
+    schedule="30 7 * * *",
     start_date=datetime(2026, 11, 1),
     catchup=False,
     default_args={"retries": 2, "retry_delay": timedelta(minutes=5)},
